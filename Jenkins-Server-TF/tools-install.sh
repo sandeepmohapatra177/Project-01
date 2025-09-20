@@ -32,7 +32,7 @@ sudo chmod 777 /var/run/docker.sock
 docker run -d  --name sonar -p 9000:9000 sonarqube:lts-community
 
 
-# Installing AWS CLI
+# Installing Azure CLI
 #!/bin/bash
 sudo apt-get install ca-certificates curl apt-transport-https lsb-release gnupg -y
 curl -sL https://packages.microsoft.com/keys/microsoft.asc | \
